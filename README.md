@@ -1,16 +1,41 @@
-## Hi there 👋
+# Hi there, I'm Harsh Puri 👋
 
-<!--
-**HPuri08/HPuri08** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### M.Sc. Data Science & Artificial Intelligence Student at Saarland University, Germany
 
-Here are some ideas to get you started:
+I'm passionate about building intelligent systems, especially in **Machine Learning**, **Deep Learning**, **Autonomous Driving**, **Computer Vision** and **NLP**. Currently working on my Master's thesis: **Quantum-supported Reinforcement Learning for Autonomous Driving** at DFKI.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔭 Currently: Master's Thesis on Quantum RL + Self-Driving Cars
+- 🌱 Previously: Research Intern at IIT Ropar (ML for cattle feed optimization)
+- 📝 Co-author of research paper: *"Text Summarization of Indian Languages: A Review"*
+- 💼 Winner of Google Developer Group Hackathon (1st place among 70+ teams)
+- 📫 Reach me: [Portfolio](https://harshpuri.lovable.app/) | [Email](mailto:harshtpuri@gmail.com) | [LinkedIn](https://linkedin.com/in/harsh-puri-229786246/)
+
+---
+
+### 🚀 Featured Projects
+
+- **[Blur-Aware Self-Supervised Pretraining for Object Detection](https://github.com/HPuri08/Blur_Aware_Object_Detection)**  
+  PyTorch implementation of SimCLR-based framework with synthetic motion blur for robust object detection in autonomous driving.
+
+- **[Binary Image Segmentation](https://github.com/HPuri08/BinaryImageSegmentation)**  
+  Classical and deep learning approaches for binary image segmentation.
+
+- **[RailAssist](https://github.com/HPuri08/RailAssist)**  
+  Web platform to assist handicapped individuals with travel needs (PHP + MySQL).
+
+- **[Technical Paper Reports](https://github.com/HPuri08/Technical-Paper-Reports)**  
+  In-depth reviews on Time Series models, Transformers, Foundational Models & more.
+
+---
+
+### 🛠️ Skills & Technologies
+
+**Languages**: Python, C++, C  
+**ML/DL Frameworks**: PyTorch, scikit-learn, Hugging Face Transformers,
+**Computer Vision**: OpenCV  
+**Others**: Git, HTML/CSS/JS, PHP, MySQL, Linear Programming
+
+---
+
+
+Feel free to explore my repositories and reach out if you'd like to collaborate or discuss opportunities in AI, ML, or Autonomous Systems!
