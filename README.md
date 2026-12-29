@@ -31,8 +31,8 @@ I'm passionate about building intelligent systems, especially in **Machine Learn
 **Languages**: Python, C++, C<br>
 **ML/DL Frameworks**: PyTorch, scikit-learn, Hugging Face Transformers<br>
 **Quantum Computing**: PennyLane, Qiskit, IQM quantum hardware<br>
-**Computer Vision**: OpenCV  
-**LLMs/Agent Framework**: LangGraph, LangChain, RAG, Model Context Protocol
+**Computer Vision**: OpenCV <br>
+**LLMs/Agent Framework**: LangGraph, LangChain, RAG, Model Context Protocol<br>
 **Others**: Git, Github, PHP, MySQL, Docker, CARLA, Linear Programming
 
 ---
