@@ -13,15 +13,14 @@ I'm passionate about building intelligent systems, especially in **Machine Learn
 ---
 
 ### 🚀 Featured Projects
-
+- **[Research Assistant: a Multi-Agent Literature Reviewer](https://github.com/HPuri08/ai-research-assistant)**
+   Multi-agent LLM system that searches, summarizes, and synthesizes research papers into structured literature reviews.
+  
 - **[Blur-Aware Self-Supervised Pretraining for Object Detection](https://github.com/HPuri08/Blur_Aware_Object_Detection)**  
   PyTorch implementation of SimCLR-based framework with synthetic motion blur for robust object detection in autonomous driving.
 
 - **[Binary Image Segmentation](https://github.com/HPuri08/BinaryImageSegmentation)**  
   Classical and deep learning approaches for binary image segmentation.
-
-- **[RailAssist](https://github.com/HPuri08/RailAssist)**  
-  Web platform to assist handicapped individuals with travel needs (PHP + MySQL).
 
 - **[Technical Paper Reports](https://github.com/HPuri08/Technical-Paper-Reports)**  
   In-depth reviews on Time Series models, Transformers, Foundational Models & more.
@@ -31,9 +30,11 @@ I'm passionate about building intelligent systems, especially in **Machine Learn
 ### 🛠️ Skills & Technologies
 
 **Languages**: Python, C++, C  
-**ML/DL Frameworks**: PyTorch, scikit-learn, Hugging Face Transformers,
+**ML/DL Frameworks**: PyTorch, scikit-learn, Hugging Face Transformers
+**Quantum Computing**: PennyLane, Qiskit, IQM quantum hardware
 **Computer Vision**: OpenCV  
-**Others**: Git, HTML/CSS/JS, PHP, MySQL, Linear Programming
+**LLMs/Agent Framework**: LangGraph, LangChain, RAG, Model Context Protocol
+**Others**: Git, Github, PHP, MySQL, Docker, CARLA, Linear Programming
 
 ---
 
